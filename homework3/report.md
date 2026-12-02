@@ -331,7 +331,7 @@ int main() {
 
 ## 測試與驗證
 
-使用 g++（C++17）編譯執行，沿用 Homework 2 的多項式。
+使用 Visual Studio 測試程式時，沿用 Homework 2 的多項式，輸入以下資料。
 
 $$
 P(x)=3x^2+2x+1
@@ -359,7 +359,7 @@ Input x for Evaluate:
 2
 ```
 
-實際輸出：
+預期輸出（已使用 g++ 核對）：
 
 ```text
 P = 3 3 2 2 1 1 0
@@ -375,7 +375,7 @@ Q(2) = 1
 
 例如 P - Q 的輸出 3 3 2 1 1 2 0，代表有三項，即 $3x^2+x+2$。其他運算也符合手算結果。
 
-編譯與執行指令（在 src 資料夾）：
+先前使用 g++ 的測試指令（在 src 資料夾）：
 
 ```shell
 $ g++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp -o main
