@@ -13,6 +13,7 @@
 | :---: | :--- | :---: | :---: |
 | Homework 1 | 遞迴（Ackermann Function、Power Set） | [完整報告](./homework1/report.md) | [原始碼](./homework1/src/) |
 | Homework 2 | 多項式（Polynomial） | [完整報告](./homework2/report.md) | [原始碼](./homework2/src/) |
+| Homework 3 | 多項式（Circular Linked List） | [完整報告](./homework3/report.md) | [原始碼](./homework3/src/) |
 
 ## 課程資源
 
